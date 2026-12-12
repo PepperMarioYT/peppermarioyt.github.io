@@ -10,7 +10,7 @@
 </head>
 <body>
     <h1>Redirecting to decomytree.com</h1>
-    <p class="big" id="counter">...</p>
+    <p class="big" id="counter">10</p>
     <p id="leaving">...</p>
     <button id="continue">Continue</button>
     <button id="cancel">Cancel</button>
@@ -83,8 +83,26 @@
 
         const timer = setInterval(() => {
             seconds -= 1;
-            CounterEl.textContent = String(seconds)
+            CounterEl.textContent = String(seconds);
+            NoticeEl.textContent = "You are leaaving " + document.referrer;
+
+            if (seconds <= 0) {
+                clearInterval(timer);
+                window.location.href = targetUrl;
+            }
         }, 1000)
+
+        continueBtn.addEventListener("click", () => {
+            clearInterval(timer);
+            window.location.href = targetUrl;
+        });
+        
+        cancelBtn.addEventListener("click", () => {
+            clearInterval(timer);
+            counterEl.textContent = "Canceled";
+            NoticeEl.textContent = "You have cancelled your redirect from " + document.referrer + ", to continue, click Continue";
+            cancelBtn.disabled = true;
+        })
     </script>
 </body>
 </html>
