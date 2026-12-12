@@ -15,12 +15,66 @@
     <button id="continue">Continue</button>
     <button id="cancel">Cancel</button>
     <style>
-        body {
-            background-color: #000;
-            color: #fff;
-            text-align: center;
-            font-family: 'Roboto', sans-serif;
-        }
+    body {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      font-family: 'Roboto', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 16px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .big {
+      font-size: 3rem;
+      font-weight: 700;
+      margin: 8px 0;
+    }
+
+    #status {
+      color: #bbb;
+      margin-bottom: 24px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    button {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 10px 22px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    #continue {
+      background-color: #d85811;
+      color: #fff;
+    }
+
+    #cancel {
+      background-color: #2a2a2a;
+      color: #fff;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
     </style>
 </body>
 </html>
