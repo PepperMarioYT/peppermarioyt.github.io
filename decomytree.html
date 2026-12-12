@@ -84,7 +84,7 @@
         const timer = setInterval(() => {
             seconds -= 1;
             CounterEl.textContent = String(seconds);
-            NoticeEl.textContent = "You are leaaving " + document.referrer;
+            NoticeEl.textContent = "You are leaving " + document.referrer;
 
             if (seconds <= 0) {
                 clearInterval(timer);
