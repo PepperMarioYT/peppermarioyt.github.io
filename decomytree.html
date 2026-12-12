@@ -92,16 +92,16 @@
             }
         }, 1000)
 
-        continueBtn.addEventListener("click", () => {
+        ContinueBtn.addEventListener("click", () => {
             clearInterval(timer);
             window.location.href = targetUrl;
         });
         
-        cancelBtn.addEventListener("click", () => {
+        CancelBtn.addEventListener("click", () => {
             clearInterval(timer);
-            counterEl.textContent = "Canceled";
+            CounterEl.textContent = "Canceled";
             NoticeEl.textContent = "You have cancelled your redirect from " + document.referrer + ", to continue, click Continue";
-            cancelBtn.disabled = true;
+            CancelBtn.disabled = true;
         })
     </script>
 </body>
