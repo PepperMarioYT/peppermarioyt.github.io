@@ -88,12 +88,16 @@
 
             if (seconds <= 0) {
                 clearInterval(timer);
+                CounterEl.textContent = "Redirecting..."
+                NoticeEl.textContent = "Please wait..."
                 window.location.href = targetUrl;
             }
         }, 1000)
 
         ContinueBtn.addEventListener("click", () => {
             clearInterval(timer);
+            CounterEl.textContent = "Redirecting..."
+            NoticeEl.textContent = "Please wait..."
             window.location.href = targetUrl;
         });
         
