@@ -80,7 +80,7 @@
         const NoticeEl = document.getElementById("leaving");
         const ContinueBtn = document.getElementById("continue");
         const CancelBtn = document.getElementById("cancel");
-
+            NoticeEl.textContent = "You are leaving " + document.referrer;
         const timer = setInterval(() => {
             seconds -= 1;
             CounterEl.textContent = String(seconds);
