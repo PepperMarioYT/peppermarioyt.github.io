@@ -11,7 +11,7 @@
 <body>
     <h1>Redirecting to decomytree.com</h1>
     <p class="big" id="counter">...</p>
-    <p>...</p>
+    <p id="leaving">...</p>
     <button id="continue">Continue</button>
     <button id="cancel">Cancel</button>
     <style>
@@ -73,5 +73,18 @@
       cursor: not-allowed;
     }
     </style>
+    <script>
+        const targetUrl = "https://decomytree.com/home?hashedId=zFcuOIiq9fqf";
+        let seconds = 10;
+        const CounterEl = document.getElementById("counter");
+        const NoticeEl = document.getElementById("status");
+        const ContinueBtn = document.getElementById("continue");
+        const CancelBtn = document.getElementById("cancel");
+
+        const timer = setInterval(() => {
+            second -= 1;
+            CounterEl.textContent = String(seconds)
+        })
+    </script>
 </body>
 </html>
